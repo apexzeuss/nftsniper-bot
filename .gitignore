@@ -1,0 +1,29 @@
+# Secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+
+# Local state (lives on Fly volume in prod)
+state.json
+state_*.json
+subscribers.json
+pending.json
+user_prefs.json
+recent.json
+tg_offset.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Fly local cache
+.fly/
